@@ -5,9 +5,9 @@ Deterministic TypeScript bot for the Hourly Solana Trading Bot Sprint
 RAY, SOL, WETH and WIF, ranked by net PnL on the final 72-hour window,
 with a placement prize only above the buy-and-hold baseline.
 
-![make.fun](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-bb48c7e2.svg)
-![rank](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-bb48c7e2/hioraeriska/solhourly26-v1/rank.svg)
-![reward](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-bb48c7e2/hioraeriska/solhourly26-v1/reward.svg)
+[![make.fun](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-bb48c7e2.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-bb48c7e2)
+[![rank](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-bb48c7e2/hioraeriska/solhourly26-v2/rank.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-bb48c7e2)
+[![reward](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-bb48c7e2/hioraeriska/solhourly26-v2/reward.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-bb48c7e2)
 
 ## Strategy
 
